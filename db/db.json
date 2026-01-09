@@ -1,0 +1,245 @@
+{
+  "posts": [
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "emma_travels",
+        "profile_pic": "src/assets/profile2.jpg"
+      },
+      "image": "src/assets/post2.jpg",
+      "caption": "Lost in the mountains 🏔️✨",
+      "likes": 342,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "This looks peaceful!"
+        },
+        {
+          "user": "wanderlust_k",
+          "comment": "Adding this to my bucket list ❤️"
+        }
+      ],
+      "timestamp": "2025-02-10T09:15:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "foodie_life",
+        "profile_pic": "src/assets/profile3.png"
+      },
+      "image": "src/assets/post3.jpg",
+      "caption": "Homemade pasta 🍝😋 #foodlover",
+      "likes": 215,
+      "comments": [
+        {
+          "user": "emma_travels",
+          "comment": "Looks delicious 🤤"
+        },
+        {
+          "user": "chef_raj",
+          "comment": "Recipe please!"
+        }
+      ],
+      "timestamp": "2025-02-09T18:45:00Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "tech_guy",
+        "profile_pic": "src/assets/profile4.jpg"
+      },
+      "image": "src/assets/post4.jpg",
+      "caption": "Late night coding 💻☕ #developerlife",
+      "likes": 98,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Relatable 😂"
+        }
+      ],
+      "timestamp": "2025-02-08T22:10:00Z"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "fitness_freak",
+        "profile_pic": "src/assets/profile5.jpg"
+      },
+      "image": "src/assets/post5.jpg",
+      "caption": "Morning workout done 💪🔥 #fitness",
+      "likes": 410,
+      "comments": [
+        {
+          "user": "tech_guy",
+          "comment": "Respect 💯"
+        },
+        {
+          "user": "emma_travels",
+          "comment": "Motivation!"
+        }
+      ],
+      "timestamp": "2025-02-12T06:45:00Z"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "street_photo",
+        "profile_pic": "src/assets/profile6.jpg"
+      },
+      "image": "src/assets/post6.jpg",
+      "caption": "City vibes 🌆📸",
+      "likes": 289,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Amazing click!"
+        }
+      ],
+      "timestamp": "2025-02-11T19:20:00Z"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 107,
+        "username": "artsy_mind",
+        "profile_pic": "src/assets/profile7.jpg"
+      },
+      "image": "src/assets/post7.jpg",
+      "caption": "Painted this today 🎨✨",
+      "likes": 156,
+      "comments": [
+        {
+          "user": "foodie_life",
+          "comment": "So creative 😍"
+        }
+      ],
+      "timestamp": "2025-02-10T16:10:00Z"
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": 108,
+        "username": "its_monica",
+        "profile_pic": "src/assets/profile8.jpg"
+      },
+      "image": "src/assets/post8.jpg",
+      "caption": "Coffee first ☕🤎",
+      "likes": 198,
+      "comments": [
+        {
+          "user": "tech_guy",
+          "comment": "Same here 😂"
+        }
+      ],
+      "timestamp": "2025-02-10T08:30:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "_bobbyy_",
+    "profile_pic": "src/assets/profile1.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "107",
+      "username": "artsy_mind",
+      "profile_pic": "/src/assets/profile7.jpg"
+    },
+    {
+      "id": 106,
+      "username": "street_photo",
+      "profile_pic": "/src/assets/profile6.jpg"
+    },
+    {
+      "id": 105,
+      "username": "fitness_freak",
+      "profile_pic": "src/assets/profile5.jpg"
+    }
+  ],
+  "stories": [
+    {
+      "id": "1",
+      "user": {
+        "id": 102,
+        "username": "emma_travels",
+        "profile_pic": "/src/assets/profile2.jpg"
+      },
+      "image": "/src/assets/story2.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 103,
+        "username": "foodie_life",
+        "profile_pic": "/src/assets/profile3.png"
+      },
+      "image": "/src/assets/story3.jpg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 104,
+        "username": "tech_guy",
+        "profile_pic": "/src/assets/profile4.jpg"
+      },
+      "image": "/src/assets/story4.jpg"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 105,
+        "username": "fitness_freak",
+        "profile_pic": "/src/assets/profile5.jpg"
+      },
+      "image": "/src/assets/story5.jpg"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 106,
+        "username": "street_photo",
+        "profile_pic": "/src/assets/profile6.jpg"
+      },
+      "image": "/src/assets/story6.jpg"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 107,
+        "username": "artsy_mind",
+        "profile_pic": "/src/assets/profile7.jpg"
+      },
+      "image": "/src/assets/story7.jpg"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 108,
+        "username": "its_monica",
+        "profile_pic": "/src/assets/profile8.jpg"
+      },
+      "image": "/src/assets/story8.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "103",
+      "username": "foodie_life",
+      "profile_pic": "/src/assets/profile3.png"
+    },
+    {
+      "id": 104,
+      "username": "tech_guy",
+      "profile_pic": "/src/assets/profile4.jpg"
+    },
+    {
+      "id": "107",
+      "username": "artsy_mind"
+    }
+  ]
+}
